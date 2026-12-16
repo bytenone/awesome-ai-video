@@ -4,7 +4,7 @@ const I18N = {
     skip: "Skip to tools",
     heroKicker: "Curated & updated · 2026",
     heroTitle: "The Best AI Video, Image & Music Tools — All in One Searchable List",
-    heroSub: "78 hand-picked tools for generating video, images and music with AI. Search instantly, filter by pricing, and find the right tool in seconds.",
+    heroSub: "79 hand-picked tools for generating video, images and music with AI. Search instantly, filter by pricing, and find the right tool in seconds.",
     catAll: "All tools", catVideo: "AI Video", catImage: "AI Image", catMusic: "AI Music",
     priceAll: "Any price", priceFree: "Free", priceFreemium: "Freemium", pricePaid: "Paid", priceOpensource: "Open source",
     featured: "Featured",
