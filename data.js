@@ -786,5 +786,15 @@ const TOOLS = [
     tags: ["open-source", "full-song"],
     desc_en: "Open-source full-song generation (lyrics + vocals + backing) from a poem or lyrics.",
     desc_zh: "开源整曲生成（歌词+人声+伴奏）。"
+  },
+  {
+    id: "name-in-tune",
+    name: "Name in Tune",
+    url: "https://nameintune.com/",
+    cat: "music",
+    pricing: "paid",
+    tags: ["personalized-songs", "song-gifts", "editable-lyrics"],
+    desc_en: "English song gifts from names and memories, with lyric review, MP3/WAV downloads and private gift pages. One-time packs from $9; limited preview credits for new accounts. Personal listening and gifting.",
+    desc_zh: "将姓名与共同回忆变成英文歌曲礼物，可先审核歌词，完成后提供 MP3/WAV 与私人礼物页。一次性套餐 9 美元起；新账号只有有限预览点数。面向个人聆听与赠礼。"
   }
 ];

@@ -2,9 +2,9 @@
 
 # ▶ Awesome AI Video
 
-**A curated, searchable list of the best AI video, image & music generation tools — 78 tools, updated for 2026.**
+**A curated, searchable list of the best AI video, image & music generation tools — 79 tools, updated for 2026.**
 
-[![Tools](https://img.shields.io/badge/tools-78-6366f1)](#ai-video-tools) [![Video](https://img.shields.io/badge/video-26-22d3ee)](#ai-video-tools) [![Image](https://img.shields.io/badge/image-27-a78bfa)](#ai-image-tools) [![Music](https://img.shields.io/badge/music-25-f59e0b)](#ai-music-tools) [![License](https://img.shields.io/badge/license-MIT-green)](#license)
+[![Tools](https://img.shields.io/badge/tools-79-6366f1)](#ai-video-tools) [![Video](https://img.shields.io/badge/video-26-22d3ee)](#ai-video-tools) [![Image](https://img.shields.io/badge/image-27-a78bfa)](#ai-image-tools) [![Music](https://img.shields.io/badge/music-26-f59e0b)](#ai-music-tools) [![License](https://img.shields.io/badge/license-MIT-green)](#license)
 
 **[🌐 Browse the interactive site →](https://bytenone.github.io/awesome-ai-video/)** (with instant search & filters)
 
@@ -113,6 +113,7 @@
 - **[Jammable](https://www.jammable.com)** — AI covers with community voice models. `Freemium`
 - **[MusicGen (Meta)](https://github.com/facebookresearch/audiocraft)** — Open-source text-to-music (Audiocraft). `Open source`
 - **[YuE](https://github.com/multimodal-art-projection/YuE)** — Open-source full-song generation. `Open source`
+- **[Name in Tune](https://nameintune.com/)** — Personalized English song gifts from names and memories, with lyric review, MP3/WAV downloads and a private gift page; one-time packs from $9, limited preview credits for new accounts. `Paid`
 
 ## Deploying the site (GitHub Pages)
 
